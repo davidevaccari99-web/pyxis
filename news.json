@@ -1,1 +1,419 @@
-{ "updated": "", "topics": [] }
+{
+ "updated": "2026-12-13T16:21:04.055Z",
+ "topics": [
+  {
+   "name": "Libri",
+   "items": [
+    {
+     "title": "Nocturne Su Apple TV: Episodi, Cast E Calendario",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSE9WeVJVU3JsVHZ0WHRiLW1yY2FqVTgtbFJGVzFOSU5lSWthMnQ0Y3JVZXNGNWtueE45Njl2QWhGX0pnQjlZanRlRnBhdjZzXzB5a1hLaDR1bkFHOElpMFpnbENTdlpoUnVJaFFfTVdNem9YMEJxUGtYR2NKUGlwTm1vNDY2Q0JLU0ZGcTU0MA?oc=5",
+     "source": "Recenserie",
+     "date": "2026-12-12T22:33:59.000Z"
+    },
+    {
+     "title": "Harry Potter E La Pietra Filosofale: Uscita, Cast E Trailer Della Serie HBO",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Dc2pTUy1lb2Vyc3o3Wm1jX1l3dE1CWlhiaU55VHBFSHROb3hocEdMQmVZSWN2TkNWdmUzREV5UjJQX2VKcEN5NlkzUDNkSnNBMmM4RVZaT0dhdE1zcWRncUVISmVlVzkyLVVqUTAtUEJPczQ3VlM5dW5HU04?oc=5",
+     "source": "Recenserie",
+     "date": "2026-12-12T22:25:32.000Z"
+    },
+    {
+     "title": "Ecco i migliori libri del 2026 per il New Yorker",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOENIV0hQVFBualEwamFVUVdwX0hmd3F3cFFnZUtiSHcwNXRoaWp5UzlEV0ZyamhiMk82LVpySExPOTY0alhpTU9NMk9yU3lPMl9BWmUtOF90QjJsXzgxbjVmSEJIeUx5aWdKR29ZVWdfTjV1UTNadlBSZjZRdmlMQlRuT2o?oc=5",
+     "source": "ilLibraio.it",
+     "date": "2026-12-12T09:07:10.000Z"
+    },
+    {
+     "title": "I ragazzi del tempo: ordine della trilogia Westfallen",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JUDVoa1pXQzJFVHlkNmt6ZXZSaUlhWVVaSmc0bmRWU1c0WVFYWC1WVTMyRzVEbXpPU3EzSG5KQVNqMUxUSjEzeURCVHdVa2JkSE9KTEZsOFpES1NqcGlfNGQwT2lFQXpJLTFNUHQ5Q0pMQQ?oc=5",
+     "source": "iCrewPlay | Libri",
+     "date": "2026-12-11T19:00:00.000Z"
+    },
+    {
+     "title": "Adulterio e libero arbitrio femminile nei romanzi, spiegati da Nadia Fusini",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXE3azhjZjNBcllwaWlUcTczMEQxYnBWTmtCTTBUZ3dHMFZhY1llajdhYzctNmtNbHJhTVNZUWpvcFIzTmFKTWhBejVvZU55bXczN280QzJLS3JETVI0TXFtSDRQdUlDRnI4LXItWEFXQzZDM18yR3drMXpMc0k4cHdHNXE0Y2szNlB4djRIOFVVMGFuYmFpX1k2bmc?oc=5",
+     "source": "SoloLibri.net",
+     "date": "2026-12-11T17:32:00.000Z"
+    },
+    {
+     "title": "Magic: libri in ordine prima di Planeswalker Netflix",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50cmJWa2RIMTlOM29DYVdPTmpFMkQxSkpPTVhidDgwbm1IWXJNbVBQcTdlbWV5UUZnMmNQbWhXMDhYallYdUI1YVU0WHN5NVhyNzhfUmJfc0pZN0JoQVRETl9tWWFsdDhKdzJ2SQ?oc=5",
+     "source": "iCrewPlay | Libri",
+     "date": "2026-12-11T17:00:00.000Z"
+    },
+    {
+     "title": "“Pasolini tra narrativa e cinema. Saggi linguistici” di Claudio Giovanardi",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3JuLXlad2wycUV2RTRFN1BWRUQ4SklWUVdOVklkUDJkUW9xd1J4Rm5pYW1fM1UxY29waVZ0NGFRdGh4Y3k3WUhuU1JOMmJrcjlMYTNTRmljTEVrT2l0cW4zUExHLW56cUFxMVBVVS1aQ0kxeGgtQmZrSGVjSGc0eXZER1VJcHJQekN2a1c3WVVteU1BZ051bm9HUjFVZVRX?oc=5",
+     "source": "SoloLibri.net",
+     "date": "2026-12-11T10:06:59.000Z"
+    },
+    {
+     "title": "Ecco i 100 migliori libri del 2026 per il New York Times",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGM3UUItcWdiaXd3Y3BrbU0wb0NBTXlkX3dodUlvejZFZ0lqVEtpQ3J6eXF0QUo4ek5iQ3BveVZWc3RDZTN6bTVrcFNBdUJkcGd2eUtqbzdUNmdaZDE4SmNsbGJBX1NEdHlwajRiOEN4NHdxRWh0Vktsc0lrUVNFdXVGaEJzdkJlYmc?oc=5",
+     "source": "ilLibraio.it",
+     "date": "2026-12-11T08:00:00.000Z"
+    },
+    {
+     "title": "Aurora Venturini: ordine dei libri, Le cugine e Friends",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWT1FzTWxtWTdxTHZaajBid1Utc3V6ZU5JU0ExbHJ4YmNkejVGaWdqaTRJQTZ4WHpZbEhhNVV2SzZoanM4ajJ4RzJzZGhFT2Z1Vng2UVlTRTFCa0xkYXNMM0FWTlVLU1NIMENUNGMzcGpzMWxjZTlJ?oc=5",
+     "source": "iCrewPlay | Libri",
+     "date": "2026-12-10T13:00:00.000Z"
+    },
+    {
+     "title": "I 10 romanzi più letti su Kindle nel 2026: il primo posto sorprende tutti",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQjY2VEROdUttc1I5VFpIN2xHQjQxdzd0OXFWQk5PNnptS1hrc3FsRFBodlFWVXR2aU10ZTVCMmltbVRvWTl0RTIyUVlJRlFiZ2tHS3ZGUjVqbFplRkhlckx1SnUtR2EzTUlhb1BR?oc=5",
+     "source": "Libreriamo",
+     "date": "2026-12-10T11:32:13.000Z"
+    },
+    {
+     "title": "Libri per chi ama i libri: Guida ai regali per non sbagliare",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LRHRzNmxaSUFrQ3FCSFdQRXRsSm80RWItdGZtNDlmNWoxWEhScUdiYjhub2Z2Z0xYXzZzUGFTbjhOWnpkUS1tR0JoSVVTcll2YWZwU1YxRndJaEtlNmlkcG5RMmlUQVIzWXJ6OHdB?oc=5",
+     "source": "Libreriamo",
+     "date": "2026-12-10T11:00:00.000Z"
+    },
+    {
+     "title": "Houellebecq, il nuovo romanzo resta fermo dopo le accuse",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3NCOWM1T25ieTZVbmtRNVdrdHFHaFNlQ3dPdWhqbnlVVGRGcmludlZjQ0R0M3VsRHdkX1BPenRYZzIza2lwdDllekoxRlljUXJWanlvRUxGQ2JyTTYyXzZ4UFFuelVEaTk0dTA3X3Q1SkczRzhRMWJ1RVRtTDJ1ekdXdEI?oc=5",
+     "source": "MetroToday",
+     "date": "2026-12-10T09:09:00.000Z"
+    }
+   ]
+  },
+  {
+   "name": "Idee creative",
+   "items": [
+    {
+     "title": "Centrotavola Natalizi Fai da Te 2026: Idee Originali",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVcUVyeFVUVjBUVWRhcU9uUXNNOW5SX253NFRqX0ZpMGFwQWtXWVQ5XzZJcWVzSGttdzBzMG8za2M2UU85UU4yMEZaMV9rbWIzZlludnl3NDcySl9DOWpvSUpTYjBkV3dDbHd2dWZDdGtoNmxjMjlHV0g4QQ?oc=5",
+     "source": "A Trendy Experience",
+     "date": "2026-12-13T15:23:38.000Z"
+    },
+    {
+     "title": "Pranzo di Natale 2026 preparare un menù che sorprende con piatti e dolci dal mondo",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlVldKRDh3NVdMYXVpRW1EWTZnOHRZYjNUcmxNRWt5RTE4NDdGQXFpcGxvUXR3b3MwVlZ3Z0JndnQ4eGY4Nlg4Z1JlZXJvOWJDcjZMUnhJOHFJUmxJakRyRW1QeUsyRl96TzZ0Q19n?oc=5",
+     "source": "A Trendy Experience",
+     "date": "2026-12-13T09:57:00.000Z"
+    },
+    {
+     "title": "Tablescaping natalizio: le tendenze 2026 su come apparecchiare la tavola di Natale",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiUV9NZEhnOURfeFMxbk5fbDIwTzEtRmlBMEUwUS16TjdQNy1qRUprRXhhVVpaVTZoQ2hBY1RrOEJtVHZuT05za1luWTJsUnZ2SHNLQVZvRHc5ZS03MTB5dHNuQWpmbVNXeVFsa2RVemxrU09kTGs3MndlQ3R1QQ?oc=5",
+     "source": "A Trendy Experience",
+     "date": "2026-12-13T06:42:00.000Z"
+    },
+    {
+     "title": "Mercato Meraviglia: a Napoli il design indipendente gioca con la scaramanzia: un’opportunità per valorizzare l’artigianato contemporaneo",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOE01ekEtVGg3SW0wbUFheDBSUnZBa3JQclV6elJRYjhWWFl2Tmlzd1ZMYk1CRFA4cHF0YUFxaThaek81THdVQmVrU0ZWN1hJZll4LUlsa2FKN1RHaVM2MXpsQjZXQ3lNWGVFellrQnlPakZsZGJfamt2Wno1Y04zb2JpU3AwTm0zdDlZY2s4Z3ZoNXBtc3dvVTlGRmMyQmNjWkZvZk9MNWtQR3ZtVkJtYnJUMNIBsAFBVV95cUxQQVY2QjhZMFAwdi1xTXFtdXBJUG15YldBZXJiSWpRcEJxU1liSnpsOUVGWjhNenpSOGpUMUh6TE5lNHZ6REV6ZFk1Rmd6MDJCREEwLTltZmFFMEc4MFBLaDF5VE9Ub3JEVk9GeGFfRUxqdE1CcjFpZkZCRDZnYnB5YzNLRXQwd1hhZ044azdmYmV6WUFrc3BTb2V4NnZFcm9FeWdoZHRHczlQaW00dkxWZw?oc=5",
+     "source": "Il Mattino",
+     "date": "2026-12-11T15:20:08.000Z"
+    },
+    {
+     "title": "Regali di Natale: 20 idee originali tra accessori, oggetti di design e proposte creative",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNNFp5Vm9ZWlBVX09RaVFzZDllUHNkWDVOZEJLYk1XeHFtLUtHYkM4MHl0R1RlT09oMWktSnVjUGRzcG1FVHktLWlwNnBPMndiV2RacWx6TmpwZlRuTlp5R2NDa25zel81RTdHMExna21SRTBGdXY3Qk0zUXhkZGNyR2xaNFRwTl92Zl9OV3dxTURYZ0JlMFhnMEIwYm9EU3VRZVhoN0JiMFAtcm9sdzc2V2haUENCendEOHpKaWdGZEkzTzU0Q21FdjFmXzJrTUg4NzhzN0poYjBkTFFIbkRLMS1CcFZNZkpNQnpqNkNjaENDME9OcTZWYmVLbmZYdWNZc3gwWFRMVS1FSUhkcWZZTUt2VVZyYW9UQW5XSkhMRWFOVVp2VmRTV2d1dWNIX0Jxc3fSAbcCQVVfeXFMUEtjY1RBdGdoQjVyT1BleEFKbUd6bnoxbFJMRENlLUFYUF9uenJvLWJhVTdiVXVPR1NuOV83SW9jVmZia1hPVVJKbFJhUDdGTzFxRW9vYm9BR3Q5b3NQeEx6RHpDQ1A3bmtxWkI4azlPWEZ3eEZVXzVtc0hyTF9ZYlJUYWJxbm5FSXRNeUZKakZ5aUhTRHpOY2RJeDVVekF2UzlqOTV2c3VrYjNiTTNfbXZMYzA1NkxkbkZDeS1IVHoyejhDa3dDT256c3hzWDVBTWx2aWVfMVhiYW9UN0VQaWtJTXBBYnJfUGp6dTdiZldNaEsyMlFrbXBZRFRqUENJZkxVQVRsRGF5UTI2YklkbDhodnctTVYwcWZlN29NQjJoZ1l2LWdLRmtzenJMd3VtNGN6MXhQVEk?oc=5",
+     "source": "Corriere della Sera",
+     "date": "2026-12-11T13:26:00.000Z"
+    },
+    {
+     "title": "Eventi weekend Campania 11-13 dicembre 2026: cosa fare",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbGhZajdKNHZGUjY0RWVGN08wSXlOaFJrZUhWSm92dENRZ1pjYll1OXV5LVRDQkgtV09uRjh2SUxTQ0pUczlIcmpYRDBRLUpLbURYRFlzNUJwVDd6Q1MzbGFWR0U0Z3laWFY1WVhFbTNZWjREX1hTQUI0eUJ1aXljbzlNUTJwU3RON3JMN2RWamxsQmVpSEZXZFAzTEdfLS1JM3ZwOEJoUHV2bXBjel9QeEx4RkJCTlBnaVBKbjlVaWkyX292RTZoRnJUR3I2WE9BM0tudmxQbw?oc=5",
+     "source": "arte in campania",
+     "date": "2026-12-11T00:56:24.000Z"
+    },
+    {
+     "title": "Gigacolor, il laboratorio creativo per creare, personalizzare e fare bricolage in famiglia",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcUhUbENJS3RZNzN4QzVCWEluWmlRTzRCMEZtWTQ0YmNkNEdCNndxQTMxcHhTSzJGbEo4VVV5QUxMRlZxZkZsRjlMeUZ6RDNCaTd4NVYtbjRvbXYySjl6YlZHTmJadlVhRWhsNUhLUG1CdEtxQzhzRkZWS283cUNGRlBHNHN1Zm9FcVROWVNiZ3Bod0JXbW10WWMtMTUxUE15cEs1UnRhcjRlMnBxTDRONnFyY1BGUm40NnBfWmxkeHBseUFKdkY1YnBVUDFYTFF3OXM5M096M1Q5MmtOeVZ3YVM2TmJfWEJn?oc=5",
+     "source": "Sortir à Paris",
+     "date": "2026-12-10T14:08:35.000Z"
+    },
+    {
+     "title": "Cosa fare di originale a Parigi e nell’Île-de-France a dicembre 2026?",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNXhqakVQWEg1aU8wRWJUYXJiSjAtaUpTX2FfaGJiVWczdDlQdEV6UThmZ0luX0FhVkQwcW5rRXZLQ2NhQkFYTTJSV01PTmdJbV8tYm9kcVZ6aEViSzNGb2VsUjZlZExJSlJzMWQtSmNPeWxReVo3bDdmcTVBdzJjcl9pOWR0ZXZNRWVfWFlzZVJ0eFEtZV9maDBtbWdIa3F2eG82SHVNdzFHTUJSclVGSWZfcFRzZVhyTEZ0R21vRDJ4am5PNjFPNzBDdVBpMnlM?oc=5",
+     "source": "Sortir à Paris",
+     "date": "2026-12-10T08:51:10.000Z"
+    },
+    {
+     "title": "Cosa fare questo fine settimana a Parigi? I mercatini di Natale dall’11 al 13 dicembre 2026 in Île-de-France",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdjFnRklLd1BZc3lUYy00NXRSNnNveEFFajRpNXdYcWREeG9wWEZHSnh1ZUhOdWRoUXpXMmMxY2JtTUR0RnMzX2wwZmIwRVltRFRqVmduQXlJeHRydC1id0gxRF9lTklwNENaMkpfVUFMOXhtLXJfenRSTkVvOUlYSC0wb3NtYVA3SEd6VjU2QlJ1UE1FQUtGaXBJVW5JVjZBWHh1QllzSS10bWlhakRLTU5XSmlaN21NOHMyRURZbEo4XzBrX0ZpSDhKZlpmeDlDR3YxN2trYlpFWHRwejJOS1AtY3MtamlpUzlDYjJKOVJ4X3RkUTlpYlpveUVnc01kUlcyS1FmQnRZSWI3?oc=5",
+     "source": "Sortir à Paris",
+     "date": "2026-12-10T08:42:00.000Z"
+    },
+    {
+     "title": "Regali di Natale da uomo, 10 idee originali per lui (per tutte le tasche). FOTO",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YQk9CLWRUZ25MYXkyMWEyako3UFlRQnhqbmhTd2gxYnM3MndoU1pLaWRkaTJMaHBTTnE3UGRlS1VLcWJ2TVB1YlRybnIxeWtHZXJFRW43bWRqQkNhMHRJUURNRVhzUXFXVDJYQWV6eHNUdw?oc=5",
+     "source": "Sky TG24",
+     "date": "2026-12-10T06:04:30.000Z"
+    },
+    {
+     "title": "Mostre immersive, attività per famiglie, spettacoli, i primi eventi natalizi…: ecco le migliori idee per questo fine settimana",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWmlSSHpTVl9aMzl3RXZYQm5wU0p5bFhQYWpVX1ZyRjZ5YlZDMkRjMWktUzV4bEJaRkliTzI0bUdIUDdSM1pTeG13Yl9lbVhJTjlSZEx1N09XV3ZpZndudE4yaTM5RUp1NHMyWnU2V2pYMWtMTXhHVVV4U0R2clpwb09WTQ?oc=5",
+     "source": "Barcelona Secreta",
+     "date": "2026-12-09T22:23:54.000Z"
+    },
+    {
+     "title": "Cosa significa l'Anno della Capra di Fuoco 2027?",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rS2NOdUdrZ0ZaUnV5bVQwQmZLTjN2ci0zUmhvTFBkejRtWDdtT1FqZmpNOUZqS1JlTk1MMWhHMHd2aS1XV1J6aUFtOTR1SFVtYkVENzZZQTBXbXlLaFJrR3E1cmNZQQ?oc=5",
+     "source": "Vietnam.vn",
+     "date": "2026-12-08T15:29:24.000Z"
+    }
+   ]
+  },
+  {
+   "name": "Casa",
+   "items": [
+    {
+     "title": "Acqua potabile, nuove regole per rubinetti e tubazioni dal 31 dicembre 2026",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORWpKV2RQdEpITWlfWmY5ZXZFQ2Z2UnNtVGRZOVlMOVRjMnFKanBXM1RqanpKbEZMQ1pjWi01REVGekRzZkVEMERPcklEbHh1Rnk4eGdCb0JSamg2T2gyUFduX1BOWXNyTmxEWktmVXZIb29xR3FmUWt1N1ZyWjJTVTlIQkhkSHdxYVdOdWRPUHF2VWJhSDZnZVlZM0k4Zk9HTkZ2U3RodGJsS3pHbzkxNTh1QQ?oc=5",
+     "source": "Casa Idea Design",
+     "date": "2026-12-13T16:00:00.000Z"
+    },
+    {
+     "title": "Lidl riscalda casa: dal 14 dicembre il termoventilatore Tronic a un prezzo difficile da ignorare",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYTJyZ1JrZ3N4UmstVi1UYUZSOVBoUWZzNUlkYmVWS0JFZTR3QV9rMGJVb0d2Q0JNbUY1a28xeEI5cnh3NmZjeGNaU2JZM2VoWWVfMXVyOWhaY0ZVbTAwOHBBLXJQd01CT0dTeUhGN0xEbGpfSXh5Z2hRQmFiNEoyTzFDUFVIYWphZ3hhQVBzRUdfenJ4MHR3X1VNMFlPX3ItRDZTdmxuNkduQ3YxZ2ZYQlJDSzFkWHl2a2t5Q0FsOFo0bnlUenFVY0Nha1M0c1ZQUzFIUm53RFRNVnc?oc=5",
+     "source": "Pianeta Design",
+     "date": "2026-12-13T05:45:47.000Z"
+    },
+    {
+     "title": "L' ecobonus per la casa cambia nel 2027 | quali lavori si possono fare col nuovo tetto massimo di 96mila euro",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZkgzeGstMkJoRGg5ekJsc1NRWjc2MUUwZ3BuSnZkSWxNOWxsNEFxdUZIZnBNSVdGRV9jMUJ2SE9oUlNIQ1lwS1I3dTJDWm42X1NXejdWVWp6TXJMdjV4UDJCeTh0UE5oek05MWtlWUlLeWl4Z0ZIM1Z5VzhPZ0R1cy1PdVVVdzE3NGY2Rk9pU0I2emVRcG9wNDI4aXlVV2ZUeHZCU05WWWRTNm5FMzlKTDh3U3l0MHRLalVDRGVZODhpdU5wVG4wUUhiaXBJTDBidDFOT0lGS0lxTENXVWhNRUJB?oc=5",
+     "source": "Zazoom Social News",
+     "date": "2026-12-13T05:36:46.000Z"
+    },
+    {
+     "title": "Nucleare a Porto Tolle, il Comitato del No: «Il Delta è la nostra casa, non vogliamo una centrale",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXJOSUo1R0Y1NGpReDZwSUhkTXpRRFF4dXhYRjJxWF9ScU5IMnZpa2FzRWd1RFBKMFNIWmwycVZOdlU2dHpIa3pPdXBUdGN4ZUd5OGZvTjFqYU5ibUlUZ2dTT1piTlJ2amVaNEszNlh6ZFY3cDVaQ1VhUG9TQ1Z6ZVdUSzJhR2FjX0RSdTNXRXdsRkRYbmlTNVZMQzNENks1b1dHU1RqNUx2YXB1ckNhYnJGSGw0cnVUREE?oc=5",
+     "source": "Rovigo.News",
+     "date": "2026-12-12T18:16:00.000Z"
+    },
+    {
+     "title": "IMU precompilata dal 2027: come funzionerà la nuova piattaforma digitale",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnlZWUtUX29xTmxST0VJM3lDdG9Qc3VPaEY2TEJUYmRRTmhLQ0tzQWRiaWZzX1NFOXo4Zy1sZEVfOTJGSEFfUldEa3U3NDdvOTQ1RkR2eGFHV3hlNl9idHJlaHEwWDdwM0x4akFBUldZU09hLVNHaHNkZmtLM2ZrMkRFdU4xaTE4aHZudU10eFoyQTlmZE8xcV95MjV5T1gxTll4aHpiV3o1dmEyck1R?oc=5",
+     "source": "Casa Idea Design",
+     "date": "2026-12-12T16:00:00.000Z"
+    },
+    {
+     "title": "Efficientamento energetico della casa, nuovo bando in arrivo: chi può fare domanda",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2wtWk1tQjU1WC1fXy1sNmtWSEJZbjJqZi1jcE1wQU9FR1hoVk1hNzgyNGhOclZEaUZhNUJEZVNwZ19sQnpHbWxJZ0k4YTZNVzNBUktsNkwwOHlNOWlYT2wwSk45MEo4bzhUanFrX18yMGs3bUlHOHlNQmpRU2VRa0JmTFRxWW5tZTh6VlZzSFFsNXVpY2tzUzJWX0dFUWdQajZEZTN0VHRUQ0E?oc=5",
+     "source": "Friuli Oggi",
+     "date": "2026-12-11T18:09:11.000Z"
+    },
+    {
+     "title": "Legge di Bilancio 2027: cosa prevede la manovra e a che punto è",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IV3BQdGJUR1NkUm9MQ1FWYjdEcDdyWU12TlpaMUZEX1UwRzBpcjZNa2Y3cGZVWWstYzllUlVmblhUanZRYlNKWGhGZGlmbGd2SU5nOWw0T2Z1WkJWZFZ6cl9LWGJxYmJvOURCSA?oc=5",
+     "source": "Finanza Report",
+     "date": "2026-12-11T12:34:11.000Z"
+    },
+    {
+     "title": "Pronostico Atalanta-Genoa: analisi, quote e consigli",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWRMc255ZTNzUmx6WlIzb1NnVzVKcjl3cTBSZEl6Ym1nR19QQUI4LU03cWk2WGRzLUdycWZyT1Q1c1NjalNXSWJibUtaYnktVGQwdlRoQlRrX0dBM2R4bWhfVjFBU0UwVzEyeV9QaGRkc25BS0R1SG9CcGJCbzNfUXQxUXl5RUZ1ZE5vVWROQk1ldw?oc=5",
+     "source": "Siti scommesse",
+     "date": "2026-12-11T11:31:34.000Z"
+    },
+    {
+     "title": "Migliore stampante Epson: guida all’acquisto (dicembre 2026)",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLU3BEa1cyZHdYYWdxVU01SWU4MDU1UVl4ZElOTEhzVkdfaE5XWEVwV1BmN0hwZWk1QVlXcEphb0xqQW9SRzhFelg4a0hMMnN4U3k4TkExZWhKWk53dDFLNw?oc=5",
+     "source": "Salvatore Aranzulla",
+     "date": "2026-12-11T08:00:00.000Z"
+    },
+    {
+     "title": "Ecobonus 2027 al 65%: detrazioni, massimali e lavori ammessi",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDRiYTVZYjRtRGRzR2w1ZnBHaFdTNFIyZGlFam1zN29IMmxMVENIZDF2VFBzc3RfWUxHM2x1dnh6dDhtWFZOUVhnZDFRWHBOSXVnWWpNaTN2TlhyVzdka3RQZnhHeXVYU3dXZVpEV1VEQnJDQWc1eVpQM3p6Tm0zNW53T1pxNzJnYzM5MFZyeGVCdw?oc=5",
+     "source": "PMI.it",
+     "date": "2026-12-11T08:00:00.000Z"
+    },
+    {
+     "title": "Bonus edilizi 2027: elenco completo, aliquote, IVA, mutui e bonus che non ci sono più",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwdGJvMTVNMGZhdS1NWWNFckx0VkoteGZ4TXdONFU2QXo3a0J3eXNOVVB3SG5GbGZjVXRuMHNWS1paVnRJOTZhX3o1OHY5TEhjV1ByVThlUDlUVkk?oc=5",
+     "source": "Ti Consiglio",
+     "date": "2026-12-11T06:45:04.000Z"
+    },
+    {
+     "title": "Consigli fantacalcio, i 10 giocatori con la fantamedia più alta in casa",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYzhvRVFpcGFsVHpkbVBLYlhWUFYzcENpWTNDRkJVb3VqTkZQd1d2VU80dWpSNGNRS0U0dUxfek1ldWk0NGRsMi1rV1dvUjlaTm54RHlhaXp2aG9rVHNPdTJCVnNVbFJydU1XazhvMjFFVXA0V1ZXbkQtRTA0emJhUGxfMURlVWd3a2JxekZVU2JyM25WWVNEOUNZMDNuNEo5TnV1aDJEWVR1TnFudk10UXJwNllGZDFldjdWbFdpU3JQQUh3SDREUjM1MXRLWXVwazJnaGdtNG9qa3VCbVpiTHFWM24?oc=5",
+     "source": "Football Addict",
+     "date": "2026-12-10T18:41:00.000Z"
+    }
+   ]
+  },
+  {
+   "name": "Finanze personali",
+   "items": [
+    {
+     "title": "Le nostre modifiche alla Legge di Bilancio 2027",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wV2ZLWjNJVUVhWERhM05jeWU5ZG1LOUJsRHFHOHJzQkRicjdQU0NTc2xGUEM4TEMxOHRncmZ0Q1pGVDFkMnpCbzN5NXlfNHFib1hQaGZEM1JvTGlnMkhaSThnS1FBWWtWcDYwaE1lTUp3OEhhMFhMYlNB?oc=5",
+     "source": "Azione",
+     "date": "2026-12-13T16:11:54.000Z"
+    },
+    {
+     "title": "Pagamenti INPS dicembre 2026: attenzione a questi bonus, puoi perderli",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLVGU4M1ZvRTJvV2VLejNCX3JKbnRQai1FTXdyaC1POUJRYWlEUm5oaGpfR2ktckpjT2dfenFCdy1BcUNKclBkTnR1aWxZWjZ2Rms3S3lsR20zWjl0a0M2ME1JYWhWQWJvUEROX0NhWGRvdHZZWWxlUW5UZU1lSUk?oc=5",
+     "source": "lentepubblica.it",
+     "date": "2026-12-13T10:09:47.000Z"
+    },
+    {
+     "title": "Fotovoltaico e accumuli: il Mase approva 135 MW in Sicilia con 149 MWh di batterie",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSkozcVE5cjlpRGpqQi1IVWNIbEdnamlPYVJESWJSWklGMlNISzg0WGh3M1UtWWVxSGs1YkVqNW5rUFR6cVUwTW1mc3ctdjhYVG1TYjZDbDBBcHlJS0F4SW9ZamZhUVZfd3RrcUtGSmVYWFF1Z3FUclhkZ1hsTkdMWXhzQUR3aUFhWFNxczkxOURFYTNUYWt5TkNFODRxX2ttdGV5am15U1Y?oc=5",
+     "source": "NEWS110",
+     "date": "2026-12-11T21:32:55.000Z"
+    },
+    {
+     "title": "A chi spetta il bonus sociale per disagio fisico 2027 e come averlo",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUR3ZzVDN2tZdVpuX3BrSnBGOHFNUVFvMWV1bXR3bkhOR2JQd1daS0JiaFlpbklTalRLOGFGNUp3V3hVLWF4SzB3bG0yRF96WUJxcG5OLWU4X0JXSzV2dXVfbjhEVWh6VnhHLWpaVGsyMlFGTlRPODByQy1MdW1lWGR4ZFFjTERwNDdwMG1iVmxxRmZtcXRpWmh5Skx2ckwyR21DQ1FrMVdTRDVXNGVSYnlPYVN3eEUwUFA0dGFya0sxU2NvdU9QYQ?oc=5",
+     "source": "Idealista",
+     "date": "2026-12-11T18:00:01.000Z"
+    },
+    {
+     "title": "Nuovo bonus da 1.500 euro nel 2027: il requisito ISEE che decide a chi spetta e come si incassa",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOazI4ZU1PRE00bmY1Vl9td18yYllKUHcxOFFGWWhHVldaREZaOUVPcm9pTkEwLVc2R0o3ZkcyWW9lcmFLN0VtRms0em5mMnYtNmpTaERLYVUtNENZdjRNQWUzQjJvZm01MmtCNEplMWJZeG1ocTlYaDJWVXBLSE1SVnJJNHBGRTJuSktEZTdFYWFJRFJrNnl4ZGt1SjJmbm5HalBLY0gydnhWb2dFR3d0NllQM2lRS0czc2FwbkMwbjlSb3F3SnRHTUpUWGVFazFqRks3bTFwT3ZqLUR2dGtvM1RfRHJlTDJNazRrY29NVXY?oc=5",
+     "source": "Businessonline.it",
+     "date": "2026-12-11T17:16:00.000Z"
+    },
+    {
+     "title": "Ecobonus 2027, le novità sul tetto unico di spesa a 96.000 euro",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVm9KbjlMdUotRDBtUGpvUTlNWTJ1elJ5WUlON09hd0Jwa3AyQ1F6QW84WllpbFNFbF94SWd5MDAwMkQyNXNHdlo5a2xNQkh2cm4xcDYxUl90WXg3ck85Q1pMbk9sY1ZRSXZoWjlwTTExMFdERUE2RlRoc2JQUl9PNm9HNG5yVklRcjhGTmYyR2tSZjVYS3BjLUdCeXZqYU9EVEdMeTJlNFlUa1Axa21yRnNHUW1ieWZWdlBqeVk0M3VHdw?oc=5",
+     "source": "Idealista",
+     "date": "2026-12-11T12:55:21.000Z"
+    },
+    {
+     "title": "Bonus in scadenza a dicembre 2026: quali richiedere entro fine anno e quali rischiamo di perdere nel 2027",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVURXYUZ4blR6ZmlRY2dpMElvUGw4Y2NNNFhUYk9xWEgxTDR0U2YxQ244Q0dEdDdBVU45bVFvZEJzcnNFallPdmd5bWs0WWR5LUZSNGdUb0JUbDd3YXhQUTZWQ21sVXB0REFzalVwSk1VT2FLZWtlWXRoUHZ6bm14Mkd2Tm4wMlBLSTFjdXBPYXhXOS1ZWjFBREpFU1UyQVYwelJYUTMtRFB3UUR4TXdSckpXNA?oc=5",
+     "source": "Studenti.it",
+     "date": "2026-12-11T09:29:00.000Z"
+    },
+    {
+     "title": "Manovra 2027: IRPEF, pensioni, misure ed emendamenti al ddl",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ULTdSVTZ6ZmhOcFR1ZlBxblJZcHpBbmVETVNrUWZkZXhGTG9Lcmt5dEpOd0xjWG5pb05RZWFLTVl5Z2duYUFVcEVKZG93SWhBOWZ1SWpncW5WYnFHaTJMS2RLcE95RHBjdnVvVA?oc=5",
+     "source": "PMI.it",
+     "date": "2026-12-11T08:00:00.000Z"
+    },
+    {
+     "title": "Bonus 2027, ecco tutti gli aiuti in arrivo",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVgxNmJSSXdVOGhUTmRGWm9XNVUycHFWSmVJRUU3SlU5OG9xVU91Unp4UUl2YjV1VG1udFdPcldtdlI0TEZYZWdtNFl2OWJ0eGc5eHEwZk85TlVqbFo2WjhQd251RW1zUDNkSEwwRGpablZoMEVEWFFNSGVNdVJxZDBPbGpSUzY3RDVJcUp6dEpUN2F3NjhzdnAwR1dmQ1E?oc=5",
+     "source": "Polesine24",
+     "date": "2026-12-11T07:45:00.000Z"
+    },
+    {
+     "title": "Modello 730 2027 | Tutte le novità in dichiarazione: cosa cambia e per chi?",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFhMWWhkSlVad2V5ZXhWaDZLQWhLQWJKRDU3T2d6LVYtVVNnVWlGMWNoMXZfOV9VaUNvT01wQzlWUFE4c2EtVm16VVh6bmdVYVRzT1dBZU1ocjdxMktPNXc3UUQ0c2ZqRTZBRG1rVU5aWFk2ajEzS3ZqQndsNFV1Ynk0ZWY5VkRuTmRlMlZDNlBiWUtqbFZNSFZvRm1aUGltMjF5NjhoQ0d4Mm5PempobFNPdTM3Z9IBuwFBVV95cUxPVTNNanJScTJ6TFlWTmFfRjJMalhGUjZKN1hkMVBXZEN0dF9aMHdqTXVKNTZ2RGFwWm1wVy1LUTN5VXg5T3JrRUdPZ1ZrYk5ROHN1ang5cFlZRXlxUHR2VV9pSjk0RzJTSnNkYTFYdXE2eFJvUjNuQmo2RFNDc2pwV1lOeklvWDg1V1kzRG1Qa2hyNHZ4bU9rSWtUdDZoRVBzUHF2Z25HZnI1cEh3VlBpNFctX2VDZ1lRS3pr?oc=5",
+     "source": "IlSussidiario.net",
+     "date": "2026-12-11T06:30:05.000Z"
+    },
+    {
+     "title": "Famiglie, pensionati, disoccupati: la indennità Inps che arrivano a ciascuno a dicembre, importi e date",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTGpjQ1g2U1habkpBclk4RVlaR3h2R3ZlRGVUSTBiR09LZmJrV01PTHlzRXM3ZnU5WXg0SUdpc0VHbXBqeFZuamlrVjM0dGNzc2ZHa0tvS3BRMlo0MWVJZG1LbFZLZjR4WjhiUi0yS21PTWRhZ2I0RFI0akxvZHdVM2ZFTFdES2Utb3pKbHVKTTZkYWxHZWtldjBtWDJDcDdpdl9GM09XNW4ycG1uWHJ0VDFabnBydmN4eUcwdVlQZ1VxRk1KcW1qMkVSYmJOcU50QlZ1RlpOVGtBVWxsZWZCN3ZvMU0?oc=5",
+     "source": "Businessonline.it",
+     "date": "2026-12-10T13:10:00.000Z"
+    },
+    {
+     "title": "Dal bonus sociale per la luce agli sconti dei carburanti: gli aiuti in sospeso dell’ultima decisione di Sánchez",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVlVuYjVyT25jczN4R0p2Y3BrN0FoUlJVLU9zUWFUTDlRTjh6RXljYWpFYVAySUM1cFN6VTZ6LUZwclFncHo1UTdXak9RcXl3aDJtVTU3QVlhMHFYalliSmNEQ0lVQTJ1TTNMbFlubXZnYU9CN1A0R3dzVGFVZWtUSzZfLTFaVnVzWEo4eGg1UWhzYUNFaXJuZFBB0gGaAUFVX3lxTE9WVW5iNXJPbmNzM3hHSnZjcGs3QWhSUlUtT3NRYVRMOVFOOHpFeWNhakVhUDJJQzVwU3pVNnotRnByUWdwejVRN1dqT1FxeXdoMm1VNTdBWWEwcVhqWWJKY0RDSVVBMnVNM0xsWW5tdmdhT0I3UDRHd3NUYVVla1RLNl8tMVpWdXNYSjh4aDVRaHNhQ0Vpcm5kUEE?oc=5",
+     "source": "Demócrata",
+     "date": "2026-12-10T12:33:00.000Z"
+    }
+   ]
+  },
+  {
+   "name": "Relazioni",
+   "items": [
+    {
+     "title": "Un appuntamento ogni 2 settimane: cos'è la regola 2-2-2 per le coppie",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVXBET3FCaVhvUWEyeF9QWHAxN0lCYlhnTlczSHlFcTc2N1dIc0cwdFRvYlJfbzdJVHplMjZPY2ctYWtRNUFqT3dQdWZRUUpLNWdaZU1KZ0Y3N2M5aE9wVGsxZW5ldjlPaGVZa0xNWWlIOUFXTzRMbmg2OUZQWmlTMDNaODlKSENlR0l4M2Q1Sndndl9wc1l3dnpIdGVtbkNPMUE?oc=5",
+     "source": "My-personaltrainer",
+     "date": "2026-12-13T13:06:00.000Z"
+    },
+    {
+     "title": "Il secondo figlio? In Italia si fa sempre meno e non è solo una questione di portafoglio",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTlvMmw1UWJDSG5YOC14WkdmMFdOckhWeGNuYUozc19IcU1PeTZ3SktsNkhrU21UT2t0Ymg4cnRsRkgyLVd2cmMyNVNEeS15bWI1VHZ0a283cEpOdThjTWNIeTk5OUNSdWU4d3VacU9aekwyNVVuS0E5NVBrLW9YZDhWdERKcThDdjAwaUkzX1dSUDR1TXZ1OXg0cXotbzB1dGszM2ZieU9IZEtWMWRaT0Rscjh1azN4d3VtMjBn?oc=5",
+     "source": "Vanity Fair Italia",
+     "date": "2026-12-13T05:30:00.000Z"
+    },
+    {
+     "title": "Psiconcologia per curare anche le ferite invisibili",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVBBOXJKZjJSOEI1OTF1RmpkU3lINHcwYXBzSF91WDhXbHhKVE5ZR2tiMmNFbTN0bWV1X1NGZUY5RFJwdXZncUJ4SkUwMWNIMEpQd255TlpaeG1aUy0xUlNVM2hZUXhKamFmX0J5UWc5NHV0NmE5bEpFTURMMXExcE90SlhrZTBGbC1zMFJLUUVzLVpTLVY2cGNYZUM3VERGWm1fN0ZUNTJueUVOWlNHcUtZbkVKUTAy?oc=5",
+     "source": "La Provincia di Cremona",
+     "date": "2026-12-13T04:30:00.000Z"
+    },
+    {
+     "title": "Upas, spoiler al 25 dicembre: Rossella e Nunzio tornano da Madrid",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHdpR1J2MmdOY3RnLVYzSFJRVHl3MGhIbEwyUmdhSDJpd1dEcGNtWjQzOWpBbER4MWdVUE5lRW1nTXpwM1VBZDZOWUlKMlpWRmJld3UxSW44VkFaVjVSY1pDZFpyaGZGbzlQbXQteS1NWFhEVklaSGxNSG05ZGx4UkQxeHJIaVluRlBIOHJjNTQ2dEpyQ08xQnNUVVRfY042YWNKaVVNR1J2dE5YblEyaFpqZ2NWWThqUDhGWGZ1V2hRZ9IBxwFBVV95cUxOWkNjU3JFUnV2b29TUC1WR0hzSDJ2aWx4SzFGQmV1aGRxaGhsckJWZnR0by1DU1RuTUM0Q09pdjhHbThGazZNYVAtSG4zWW9Jakw4U3VjS2RvaEpDTVdNVWlLbXlDMl91NlFLUTdGUmdtckhHM3pZME56eXFtTE1PZWRfVlRRcno4aEhnYjd3OEhNdUgxOGtRNnpZbWphMW4xaWVPdjJCVEpERnp6QXYzV1hicjdyeVdsd2F6Q0d4UjdrNmdFa1FN?oc=5",
+     "source": "Blasting News",
+     "date": "2026-12-12T16:59:31.000Z"
+    },
+    {
+     "title": "La violenza domestica contro gli uomini è in aumento: perché così tante persone rimangono in silenzio?",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHpQODRoS3FyOUNrRVBxSXRvQ0QyUW9rSFhvLXJEeTZkQnRheHBlYUtQVUNBeDE3T21xQk04NG84aENNQ2l0RWR0Ump0ZTk4OFY2a3NtNDlHQkNzUmlaUTJabWVXYjZkU0d2aGFlS25BLTAtMWJ3d3pIS2RvZlEwWFlvQjE2OWw4T09qOVI4NWpvMURKOUE?oc=5",
+     "source": "Vietnam.vn",
+     "date": "2026-12-12T09:57:48.000Z"
+    },
+    {
+     "title": "Marcuzzi e Tiago, l’amore cresce tra viaggi e un oceano in mezzo",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUc1TFdUSl9fN2s5WDVUYzJEQjBDaWRJUm81SzAyWE1iSU1ZWGh1eVBGM1ZnRU8zYUt4QndKZEhfd1lIenBlM0FIWnhxVDhJMHVXR3FzTGpUN2pRdG5qbXowaHhPNGZXZ2YyVVJBN1BHUm1ta0hPU3g4WFVwTElLYmUxa2JUeTJCQUFtNTln?oc=5",
+     "source": "MetroToday",
+     "date": "2026-12-12T09:42:00.000Z"
+    },
+    {
+     "title": "Francia abolisce il dovere coniugale: il consenso diventa legge",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EUkJnT0FFX3p3TFpXSVFtUWVrZnJRTGwzZWpKVFZTRDZtYUVxaGdwMWFheUY5MmU2cE5xQnJITlh0X2JyY09oZDlNaXFCWTRqSENDY1ZMS1pPMTBpRmw0Q29mdExxZ2FHX0JpVVYzUDBCUU9tNHU4MlhB?oc=5",
+     "source": "DireDonna",
+     "date": "2026-12-12T08:39:38.000Z"
+    },
+    {
+     "title": "Ilary Blasi, Bastian Muller e le parole sulla nuova relazione",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3JHY1dOcUtrdXRzemZkaGlQSDNnb09ZckNkN1FoZUFHQ0VWbFJmdVNVZFBpVVZFVXpNY0RzSlZlNl9saU5URmdPWndHMXR4dWZZWEVjMmxyV29LS0ZSLU1BYnl5RERISVBnVWUwYVdQTDN3OUhCa1E0SVVJUktRdU41dmlCWHRrM05HcWR3a3E0OUo3Si1R?oc=5",
+     "source": "Donne Magazine",
+     "date": "2026-12-12T07:13:01.000Z"
+    },
+    {
+     "title": "L'architetto senza fede. Perché una pastorale costruita sulle scienze umane non abita il Mistero",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGlkUHAteVc5ZXJOU0R1eU9tOXo3bVZ0Mms2eGtFVV9fakNQUVVoWmQ2ZkRwaXNzWnkyOXNieE5Kc1I4aXg3enY5ZXVMTXRXSlZPRFdoM1RaamhraEViLVNDT3BXN3NYelpIYV85NFV5cFhqVGFNMDdlVThxUjZDS2pkSGtqZjVBbkJlVUZZQzF4SXFuRHE0TVFPU3BXWWZHdmlocDRQbERxMm12RWVMSXVkUUc5MUJ4SFdQRjNGR0tIYUJW?oc=5",
+     "source": "Il blog di Sabino Paciolla",
+     "date": "2026-12-11T19:55:33.000Z"
+    },
+    {
+     "title": "L'amore di Mark Zuckerberg e Priscilla (in attesa del quarto figlio dopo Maxima, August e Aurelia)",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGlPTWtqZlJ2aDFQSVNXT0pOU1N6SWEzc2Zqal9VT0k4dnQ1NDRQLXdSd3N6YW9iR3o3ZFVCNjBzVEJqVmVOWlhpX1laZ3p4SlBMSElqZ0d0WThVX0t5cEFGc2NSN2ZvRFZfNlBFcndLbnFZdXFZbjJsTGYtbjJ3MTNTMjBqNlAxRDZQaEtJdGFIdmZRMHN2WlVpRW43UDVveS10WVNKeDJVdw?oc=5",
+     "source": "ELLE",
+     "date": "2026-12-11T16:39:30.000Z"
+    },
+    {
+     "title": "Innovare la comunicazione politica e promuovere l'amicizia tra Vietnam e Laos a partire dalla base.",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGkxOXFOcl9oVl81ejNsd1ZNUXJDZHp2MnBtV2llY3NwemxvMUtYc0c5R25sODlpd2pDblotOFB2NThDQkVTTTBXS2FkNUkyN3EwTXI4b0NQYWMxdWlaYUw5aGZfVTZkd3hIM3RsQ1ZEekY0TzZRZnJSYWQ0UnJ2Vkw3eFNqaDJFUFM5bnhUOWZDWE96UUU1YUtpb1pDdllJOWF3?oc=5",
+     "source": "Vietnam.vn",
+     "date": "2026-12-11T16:02:10.000Z"
+    },
+    {
+     "title": "NEWS - Special Olympics Italia al Ministero della Cultura per parlare di inclusione, linguaggio e relazioni",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd1lfdmVuQXNCYWVGQ0ttMU1IMHhlQldJTE9iTnY3YlM4X1YxcC1PaUpFQ3NjWDZDa01lTkZFVlFudGZjYXg3bHlreTJLbDFLbnROeTF1TlJJOGFyMUdfYjNnWVlucUxzcHJ2T1lNb2lPYXd3UnQ0b2JOTjRGeWlST25lNjVNYVh6dDZKZHNxWmJ3aGJjbjNiWVRZWVBpYkxtT19uc1NNdktLZjhnRzJwYTFrNEdzTHh2Q2F0Qi1VSWZmSjJsblBwUHVETEJFbEcxR3A4OUJyeFZhVXBKajdTTkprc25kR19XdXM0dnF3TQ?oc=5",
+     "source": "Napoli Magazine",
+     "date": "2026-12-11T14:32:00.000Z"
+    }
+   ]
+  },
+  {
+   "name": "Allenamento e nutrizione",
+   "items": [
+    {
+     "title": "Stanchezza, stress e cambiamenti ormonali per le donne over 40, in un libro 10 strategie salva salute",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdC1abExObmFUUjZVb3M0NE5WZ2JZa3k2Z3EtdUJBVE5KMUhfOXluMW5wVEw2SVRYWUJHeEt0WmVmbExPQW95ZkdaQVpJbjBySk1vWXVJdEhhVFZ3LUtUNzZEb1RMSndWcGRYT3dpRUZGTmM2aDNnem5UQWRPZ05vU0FkWWRWUzQxN2RTYjY3MEpjcWd1QnFrNDg1bGk2Y2VKLW9nc2FMWlRrWWl5RVhCeWNVazZzUTRXdTQ3MkxnY19xMGNVUkpqVHlRVnNhcEFqVGNIZ3ZaZzJIbjFJQXY0WXZXQWtTcFU2ODZOdA?oc=5",
+     "source": "Adnkronos",
+     "date": "2026-12-12T18:03:49.000Z"
+    },
+    {
+     "title": "Aumenta la massa muscolare dopo i 40 anni: 5 modifiche da fare basate su evidenze scientifiche",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHVVd2ZBY3RXRjhvTnlBTVRvYkdrcUVRM1E5U3kwZFVlQUhubVNKdnI0QndmbjdTVDhTRGNoc3BpNktoV3ZqdGQwZHhPS19rYVFCXzltaHhoRDB6dm9TNEc4b2FOUWxiZ0VCNlR2TDl3V19LWDQ1b2lKU002cXIwMU9LeVVpS3RsQ3QzeG1VRGlBWWhWbm1F?oc=5",
+     "source": "Men's Health",
+     "date": "2026-12-09T14:06:24.000Z"
+    },
+    {
+     "title": "Il caso di Sjo Herben | tra anabolizzanti dieta da 8000 calorie e quella pericolosa corsa alla massa",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNakY0M24ycHZWSjJfYmxpVFBTd1h6VE9zS0xMaUFNVUdoZ3h0VW5DQWFlMXQ3V1RLdkhiT1N3VVgzMUlfMm5oSENORWdTZm9zUGs0Wm1TOHhuMFJfRC1QZzFPWWgtRmQ0YWZ4TUJVRG1rQ0cyQWJxZ19VRGU5UGl1M2NkNkYxZ09yOHZDeExzNGxtT1lzYXBhU1FsRF9yb2VXbFcxOXN4MFYzZEtvOVpPQzMxTVFkN1p6N1NlcEpOWjJ2dXRoamUwcnpaQ1hlMF9nZllYc0liZng?oc=5",
+     "source": "Zazoom Social News",
+     "date": "2026-12-09T13:18:10.000Z"
+    },
+    {
+     "title": "Le diete drastiche fanno perdere più proteine corporee: perché dimagrire velocemente non è sempre una buona idea",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQb2tGYlNZSFJVZUpYUktpUEtMbDRURUJBLWlwOFFFQzFPRGo2cFB5Z0dTQUpodV90WlpIdGxPQkNEeFBEcHdBVDgtOTFuOEdjbHdoelNKOS1aUjBpNWhqX3hVWXNuMDR2MXRnQWNsQXV4dmJLQlBhTXZUY3RQelBCTlBxRzFsWFNLMjNtN0h3d2F2ekJoeDZWS2ZVNDdadVJOWms2bU1iM0JRWURKNWsyLXJ6aWh1M0oxdG1uWE93QU5aVWxKQll6bmNZbVNaTW5pLTZ6THQ4aHh5MXVNSGY1YUlfZE1meHdLUWR0dXlYMDlNZzNFN2c3Y1B4bV8zUQ?oc=5",
+     "source": "greenMe",
+     "date": "2026-12-08T13:08:26.000Z"
+    }
+   ]
+  }
+ ]
+}
