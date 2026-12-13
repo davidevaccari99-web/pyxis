@@ -1,0 +1,4 @@
+node_modules/
+test-results/
+*backup*.json
+dati-privati/
