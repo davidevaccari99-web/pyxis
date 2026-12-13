@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pyxis</title>
+  <meta name="description" content="Hub personale: cose da fare, cucina, allenamento e notizie. I dati restano sul telefono.">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Pyxis">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1 id="title">Pyxis</h1>
+    <div class="row">
+      <button class="icon rev-btn" data-a="review" aria-label="Torna alla revisione della settimana">🧭</button>
+      <button class="icon" data-a="settings" aria-label="Impostazioni e backup">⚙️</button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <div id="timer" class="timer" hidden role="timer" aria-live="off">
+    <span>⏱ Recupero</span><strong id="timer-t">0:00</strong>
+    <button class="btn sm sec" data-a="timer-add">+30s</button><button class="btn sm ghost" data-a="timer-stop" aria-label="Ferma timer">✕</button>
+  </div>
+  <button class="fab" data-a="capture" aria-label="Scrivi al volo una cosa da ricordare">＋</button>
+  <nav id="tabs" class="tabs" aria-label="Sezioni"></nav>
+  <div id="sheet" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>Pyxis ha bisogno di JavaScript.</noscript>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

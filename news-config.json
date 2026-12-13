@@ -1,0 +1,14 @@
+{
+  "_info": "Argomenti delle notizie. Ogni mattina GitHub cerca le query (ultimi 7 giorni) e tiene solo i titoli che contengono almeno una parola di 'keep' (se presente) e nessuna di 'exclude'. Modifica liberamente.",
+  "lang": "it",
+  "perTopic": 12,
+  "exclude": ["oroscopo", "gossip", "vip", "meteo", "calciomercato", "lotto", "superenalotto", "sconto", "offerta amazon", "coupon"],
+  "topics": [
+    { "name": "Libri", "queries": ["libri da leggere consigli", "migliori libri saggistica", "nuovi libri in uscita romanzi"] },
+    { "name": "Idee creative", "queries": ["idee creative fai da te", "progetti creativi weekend", "creatività hobby nuovi"] },
+    { "name": "Casa", "queries": ["consigli gestione casa", "risparmio energetico casa consigli", "organizzazione casa trucchi"] },
+    { "name": "Finanze personali", "queries": ["finanza personale consigli risparmio", "investimenti ETF principianti", "bonus fiscali famiglie novità"] },
+    { "name": "Relazioni", "queries": ["psicologia di coppia", "relazione di coppia consigli psicologo", "comunicazione nella coppia"] },
+    { "name": "Allenamento e nutrizione", "queries": ["ipertrofia allenamento studio", "alimentazione massa muscolare", "calisthenics progressioni"], "lang": "it" }
+  ]
+}

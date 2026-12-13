@@ -1,0 +1,14 @@
+{
+  "name": "pyxis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hub personale PWA. Nessun dato personale nel repository.",
+  "scripts": {
+    "test": "playwright test",
+    "serve": "node tools/serve.js",
+    "news": "node tools/fetch-news.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2"
+  }
+}
